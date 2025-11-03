@@ -1,0 +1,128 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styleform.css">
+    <script
+	src="https://kit.fontawesome.com/7e5b2d153f.js" crossorigin="anonymous"></script>
+    <script defer src= "index.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>abastovirtual</title>
+<style type="text/css">
+.nav li ul{
+	display:none;
+	
+}
+.nav li:hover>ul{
+	display:block;
+}
+.nav li ul li{
+	position:relative;
+}
+
+body,td,th {
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #FFF;
+}
+body {
+	background-image: url(fondo.webp);
+	background-size: 100% 100%;
+	background-attachment: fixed;
+}
+.negro {
+	color: #000;
+}
+.azul {
+	color: #00C;
+}
+</style>
+</head>
+
+<body>
+<table width="1024" border="0" align="center" cellpadding="0" cellspacing="10">
+  <tr>
+    <td colspan="2" align="center" valign="middle">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
+    <header class ="header">
+    	<nav class="nav">
+        <a href="#" class="logo nav-link">Registrar Clientes</a>
+        <button class="nav-toggle">
+        	<i class="fas fa-bars"></i>
+        </button>
+        	<ul class="nav-menu">
+            	<li class="nav-menu-item">
+                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Pag principal</a>
+                </li>
+                
+                <li class="nav-menu-item">
+                	<a href="cliente.html" target="_self" class="nav-menu-link nav-link">Agencias Disponibles</a>
+                </li>
+               
+                <li class="nav-menu-item">
+                	<a href="cliente.html" target="_self" class="nav-menu-link nav-link">Clientes Premuim</a>
+                                   
+                </li>
+                <li class="nav-menu-item">
+                	<a href="cliente.html" target="_self" class="nav-menu-link nav-link">Promociones</a>
+                </li>
+          </ul>
+        </nav>
+      </header>
+            
+    </td>
+  </tr>
+  <tr>
+   <form action="registrocli.php" method="POST">
+    <p class="negro">Al registrarte como cliente, obtendras varios beneficio como, conocer acerca de ofertas y novedades de las diferentes empresas que forman parte de la plataforma, ademas que tendras la oportunidad de veficar precios y calidad mediente la experiencia de los demas clientes</p>
+   <div class="container-form">
+    
+    <h2 class="azul">Proporciona tus datos</h2>
+    
+    
+    	<input type="text" name="nombre"
+    placeholder="Ingresa tu nombre completo"
+    class="campo">
+    	<input type="contrasena" name="contrasena"
+    placeholder="Ingresa tu contraseña"
+    class="campo">
+    <input type="telefono" name="telefono"
+    placeholder="Ingrese su numero celular"
+    class="campo">
+   		<input type="nombre_tienda" name="nombre_tienda"
+    placeholder="Cual es el nombre de tu tienda"
+    class="campo">
+   		<input type="direccion" name="direccion"
+    placeholder="Direccion de tu tienda"
+    class="campo">
+   		<input type="correo" name="correo"
+    placeholder="Cual es tu correo electronico"
+    class="campo">
+       
+    	<input type="submit" name="enviar"
+    value="Inscribir cliente" class="btn-enviar">
+    <p class="azul">ingresa como usuario aqui <a class="negro" href=ingrecliente.html>ingresa a tu cuenta</a></p>
+
+     </form>
+     
+   </div>
+   
+  
+  </tr>
+  <tr>
+    <td align="right" valign="top">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="left">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="right">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top"><img src="logo app encuentraloaqqui.jpg" width="28" height="38" alt="logo" />Alizon Achacollo &copy; 2022 Todos los Derechos Reservados<img src="logo app encuentraloaqqui.jpg" width="28" height="38" alt="logo" /></td>
+  </tr>
+</table>
+</body>
+</html>

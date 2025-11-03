@@ -1,0 +1,120 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styleform.css">
+    <script
+	src="https://kit.fontawesome.com/7e5b2d153f.js" crossorigin="anonymous"></script>
+  <script defer src= "index.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>abastovirtual</title>
+<style type="text/css">
+.nav li ul{
+	display:none;
+	
+}
+.nav li:hover>ul{
+	display:block;
+}
+.nav li ul li{
+	position:relative;
+}
+
+body,td,th {
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #FFF;
+}
+body {
+	background-image: url(cliente.webp);
+	background-size: 100% 100%;
+	background-attachment: fixed;
+	color: #000;
+}
+.negro {
+	color: rgb(14, 14, 13);
+	text-align: center;
+	font-family: "Roboto", Monaco, monospace;
+}
+.azul {
+	color: #009;
+  
+  
+}
+.socioresgistrado {
+	color: rgb(3, 2, 2);
+  text-align: center;
+	font-family:'arial', Times, serif;
+  font-size: medium;
+}
+
+
+</style>
+</head>
+
+<body>
+<table width="1024" border="0" align="center" cellpadding="0" cellspacing="10">
+  <tr>
+    <td colspan="2" align="center" valign="top">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
+    <header class ="header">
+    	<nav class="nav">
+        <a href="#" class="logo nav-link">AGENCIAS VIRTUALES</a>
+        <button class="nav-toggle">
+        	<i class="fas fa-bars"></i>
+        </button>
+        	<ul class="nav-menu">
+            	<li class="nav-menu-item">
+                	<a href="inicio.html" target="_self" class="nav-menu-link nav-link">Registrar Agencia</a>
+                </li>
+                <li class="nav-menu-item">
+                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Agencias Disponibles</a>
+                </li>
+               
+                <li class="nav-menu-item">
+                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Clientes Premium</a>
+                                     
+                </li>
+                <li class="nav-menu-item">
+                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Promociones</a>
+                </li>
+          </ul>
+      </nav>
+      </header>
+            
+    </td>
+    
+  </tr>
+  <h2 class="negro">Bienvenido a Agencias Virtuales, aqui te proporcionamos todos los insumos que necesitas para tu negocio en cuanto a alimentos procesados se refiere, y te presentamos todas las propuestas disponibles para incrementar tus ganancias. </h2>
+  <p class="socioresgistrado">Si ya eres un socio resgistrado ingresa a tu cuenta en la parte inferior, gracias.</p>
+ <tr>
+   <form action="validarcli.php" method="POST">
+   <div class="container-form">
+    
+    <h2 class="azul">Ingresar a tu cuenta Cliente</h2>
+    
+    
+    	<input type="text" name="nombre"
+    placeholder="Ingrese nombre de usuario"
+    class="campo">
+    	<input type="contrase" name="contrasena"
+    placeholder="Ingrese Contraseña"
+    class="campo">
+   	
+    	<input type="submit" name="enviar"
+    value="Validar" class="btn-enviar">
+    <p class="azul">Si no tiens tu cuenta de usuario registrate</p>
+    <p class="azul">Crea tu cuenta agencia aqui <a class="negro" href=inicio.html>Registrarse</a></p>
+    <p class="azul">Crea tu cuenta cliente aqui <a class="negro" href=cliente.html>Registrarse</a></p>
+
+     </form>
+    
+   </div>
+  
+  
+  </tr>
+  
+</body>
+</html>
