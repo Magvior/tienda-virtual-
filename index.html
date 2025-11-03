@@ -1,53 +1,22 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-	<link rel="stylesheet" href="style.css">
-  <link rel="stylesheet"  href="styleform.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
-  <script
+	<!-- <link rel="stylesheet" href="style.css"> -->
+  <!-- <link rel="stylesheet"  href="styleform.css"> -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script
 	src="https://kit.fontawesome.com/7e5b2d153f.js" crossorigin="anonymous"></script>
   <script defer src= "index.js"></script>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <title>abastovirtual</title>
 <style type="text/css">
-.nav li ul{
-	display:none;
-	
-}
-.nav li:hover>ul{
-	display:block;
-}
-.nav li ul li{
-	position:relative;
-}
 
-body,td,th {
-	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
-	font-size: 14px;
-	color: #FFF;
-}
 body {
 	background-image: url(portada.jpg);
 	background-size: 100% 100%;
 	background-attachment: fixed;
-	color: #000;
-}
-.negro {
-	color: rgb(14, 14, 13);
-	text-align: center;
-	font-family: "Roboto", Monaco, monospace;
-}
-.azul {
-	color: #009;
-  
-  
-}
-.socioresgistrado {
-	color: rgb(3, 2, 2);
-  text-align: center;
-	font-family:'arial', Times, serif;
-  font-size: medium;
+	/* color: #000; */
 }
 
 
@@ -55,69 +24,65 @@ body {
 </head>
 
 <body>
-<table width="1024" border="0" align="center" cellpadding="0" cellspacing="10">
-  <tr>
-    <td colspan="2" align="center" valign="top">&nbsp;</td>
-  </tr>
-  <tr>
-    <td colspan="2" align="left" valign="top">
-    <header class ="header">
-    	<nav class="nav">
-        <a href="#" class="logo nav-link">AGENCIAS VIRTUALES</a>
-        <button class="nav-toggle">
-        	<i class="fas fa-bars"></i>
+  <header class ="header">
+      <nav class="navbar navbar-expand-lg bg-info">
+        <a class="navbar-brand text-white" href="#">AGENCIAS VIRTUALES</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
         </button>
-        <button class="btn btn-danger">
-        	<i class="fas fa-bars"></i> hola
-        </button>
-        	<ul class="nav-menu">
-            	<li class="nav-menu-item">
-                	<a href="inicio.html" target="_self" class="nav-menu-link nav-link">Registrar Agencia</a>
-                </li>
-                <li class="nav-menu-item">
-                	<a href="ingrecliente.html" target="_self" class="nav-menu-link nav-link">Cuenta Cliente</a>
-                </li>
-               
-                <li class="nav-menu-item">
-                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Clientes Premium</a>
-                                     
-                </li>
-                <li class="nav-menu-item">
-                	<a href="index.html" target="_self" class="nav-menu-link nav-link">Promociones</a>
-                </li>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="nav justify-content-end">
+            <!-- <li class="nav-item">
+              <a class="nav-link  text-white" aria-current="page" href="inicio.html">Registrar Agencia</a>
+            </li>
+            <li class="nav-item">
+              <a href="ingrecliente.html" target="_self" class="nav-link text-white">Cuenta Cliente</a>
+            </li> -->
+            <li class="nav-item">
+              <a onclick="alert('proximamente')" href="#" target="_self" class="nav-link text-white">Clientes Premium</a>
+            </li>
+            <li class="nav-item">
+              <a onclick="alert('proximamente')" href="#" target="_self" class="nav-link text-white">Promociones</a>
+            </li>
           </ul>
+        </div>
       </nav>
       </header>
-            
     </td>
     
   </tr>
-  <h2 class="negro">Bienvenido a Agencias Virtuales, aqui te proporcionamos todos los insumos que necesitas para tu negocio en cuanto a alimentos procesados se refiere, y te presentamos todas las propuestas disponibles para incrementar tus ganancias. </h2>
-  <p class="socioresgistrado">Si ya eres un socio resgistrado, ingresa a tu cuenta en la parte inferior, gracias.</p>
- <tr>
-   <form action="validar.php" method="POST">
-   <div class="container-form">
-    
-    <h2 class="azul">Ingresar a tu Cuenta Agencia</h2>
-    
-    
-    	<input type="text" name="usuario"
-    placeholder="Ingrese nombre de usuario"
-    class="campo">
-    	<input type="contrase" name="contrase"
-    placeholder="Ingrese Contraseña"
-    class="campo">
-   	
-    	<input type="submit" name="enviar"
-    value="Validar" class="btn-enviar">
-     </form>
-     <p class="azul">Si no tienes tu cuenta de usuario registrate</p>
-     <p class="azul">Crea tu cuenta agencia aqui <a class="negro" href=inicio.html>Registrarse</a></p>
-     <p class="azul">Crea tu cuenta cliente aqui <a class="negro" href=cliente.html>Registrarse</a></p>
-   </div>
-  
-  
-  </tr>
-  
+  <div class="container mb-3">
+    <br>
+    <h3 style="font-size: 2rem; text-align: justify;">Bienvenido a Agencias Virtuales, aqui te proporcionamos todos los insumos que necesitas para tu negocio en cuanto a alimentos procesados se refiere, y te presentamos todas las propuestas disponibles para incrementar tus ganancias. </h3>
+    <h6 class="text-center text-secondary">Si ya tienes una cuenta, ingresa mediante tus credenciales, gracias.</h6>
+    <div class="row">
+      <div class="col-sm-12 col-md-6 col-lg-6 offset-md-3 offset-lg-3 offset-xs-12">
+        <div class="card">
+          <div class="card-header bg-info bg-gradient m-2">
+            <h5>Iniciar Sesión</h5>
+          </div>
+          <div class="card-body">
+            <form action="validar.php" method="POST">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="usuario" placeholder="Ingrese nombre de usuario" name="usuario">
+                <label for="usuario">Usuario</label>
+              </div>
+              <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="clave" placeholder="Ingrese contraseña" name="clave">
+                <label for="clave">Contraseña</label>
+              </div>
+              <div class="text-center">
+                <button type="submit" name="enviar" class="btn btn-primary">Validar</button> <hr>
+              </div>
+              <span class="text-secondary">Si no tienes tu cuenta de usuario registrate</small> <br>
+              <span class="text-secondary">Crea tu cuenta agencia aqui <a href=inicio.html><b>Registrarse</b></a></small> <br>
+              <span class="text-secondary">Crea tu cuenta cliente aqui <a href=cliente.html><b>Registrarse</b></a></span> <br>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>

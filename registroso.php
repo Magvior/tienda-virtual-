@@ -5,19 +5,22 @@
 	 include('db.php');
 	 
 	 $nombre=$_POST['nombre'];
-	 $contrasena=$_POST['contrasena'];
 	 $telefono=$_POST['telefono'];
 	 $nombre_negocio=$_POST['nombre_negocio'];
 	 $direccion_negocio=$_POST['direccion_negocio'];
-	 $nro_productos=$_POST['nro_productos'];
-	 	 
-	 $consulta = "INSERT INTO `vendedor` ( `nombre`, `contrasena`,`telefono`, `nombre_negocio`, `direccion_negocio`, `nro_productos`) VALUES ('$nombre', '  $contrasena','$telefono', '$nombre_negocio', '$direccion_negocio', '$nro_productos');";
+	 $correo=$_POST['correo'];
+	 $nro_producto=$_POST['nro_producto'];
+
+	
+	 $consulta = "INSERT INTO `vendedor` ( `nombre`, `correo`,`telefono`, `nombre_negocio`, `direccion_negocio`, `nro_producto`) VALUES ('$nombre', '  $correo','$telefono', '$nombre_negocio', '$direccion_negocio', '$nro_producto');";
 	 $resultado=mysqli_query($conexion,$consulta) or die ("error de Registro");
 	 echo "registro exitoso, nos pondremos en contacto para verificar su informacion";
+	// header("location:index.php");
+
 	 mysqli_close($conexion);
 	 
 
 ?>
 <html>
-<p class="azul">volver a la pagina principal <a class="negro" href=index.html>clik aqui</a></p>
+<p class="azul">volver a la pagina principal <a class="negro" href=index.php>clik aqui</a></p>
 </html>

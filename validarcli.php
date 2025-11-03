@@ -4,13 +4,13 @@
 	 
 	 
 	 $usuario=$_POST['nombre'];
-	 $contrase=$_POST['contrasena'];
+	 $clave=$_POST['clave'];
 	session_start();
 	$_SESSION['cliente']=$usuario;
 	
 	include('db.php');
 	
-	$consulta="SELECT*FROM  cliente WHERE nombre='$usuario' and contrasena='$contrase'";
+	$consulta="SELECT * FROM  cliente WHERE nombre='$usuario' and clave='$clave'";
 	$resultado=mysqli_query($conexion,$consulta);
 	
 	

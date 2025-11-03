@@ -4,7 +4,6 @@ body {
 	padding:90px 20px 0;
 }
 .header{
-	background-color:rgb(13, 20, 245);
 	height:80px;
 	position:fixed;
 	width: 100%;
@@ -17,7 +16,7 @@ body {
 	
 }
 .nav-link{
-	color:#FFF;
+	/* color:#FFF; */
 	text-decoration:none;
 }
 .logo{
