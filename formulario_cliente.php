@@ -15,6 +15,14 @@
 
           <div class="card-body">
             <div class="form-floating mb-3">
+              <input type="text" name="usuario" placeholder="Usuario" class="form-control" id="usuario">
+              <label for="usuario">Usuario</label>
+            </div>
+            <div class="form-floating mb-3">
+              <input type="password" name="clave" placeholder="Clave" class="form-control" id="clave">
+              <label for="clave">Clave</label>
+            </div>
+            <div class="form-floating mb-3">
               <input type="text" class="form-control" name="nombre" id="usuario" required placeholder="Nombre Completo">
               <label for="usuario">Nombre completo</label>
             </div>

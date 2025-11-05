@@ -14,7 +14,7 @@
 		</tr>
 			<?php
 				if ($inc) {
-					$consulta = "SELECT * FROM vendedor";
+					$consulta = "SELECT * FROM vendedor order by id asc";
 					$resultado = mysqli_query($conexion,$consulta);
 					if ($resultado) {
 						while ($row = $resultado->fetch_array()) {

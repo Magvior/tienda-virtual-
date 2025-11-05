@@ -52,7 +52,16 @@
             <a href="clientes_registrados.php" target="_self" class="nav-link">Clientes Registrados</a>
           </li>
           <li class="nav-item">
-            <a href="elegirprod.php" target="_self" class="nav-link">Registra Productos</a>
+            <?php
+            session_start();
+            if (isset($_SESSION['rol'])) {
+              if($_SESSION['rol'] == 'AGENCIA'){
+                ?>
+                  <a href="ver_producto.php" target="_self" class="nav-link">Registra Productos</a>
+                <?php
+                }
+            }
+        ?>
           </li>
         </ul>
       </div>

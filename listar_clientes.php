@@ -16,11 +16,11 @@
 		<tr>
 			<?php
 				if ($inc) {
-					$consulta = "SELECT * FROM cliente";
+					$consulta = "SELECT * FROM cliente order by id asc";
 					$resultado = mysqli_query($conexion,$consulta);
 					if ($resultado) {
 						while ($row = $resultado->fetch_array()) {
-							$id = $row['id_cliente'];
+							$id = $row['id'];
 							$nombre = $row['nombre'];
 							$telefono = $row['telefono'];
 							$nombre_tienda = $row['nombre_tienda'];

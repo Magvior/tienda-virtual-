@@ -4,12 +4,14 @@
 	$usuario=$_POST['usuario'];
 	$clave=$_POST['clave'];
 	session_start();
-	$_SESSION['usuario']=$usuario;
 	include('db.php');
 	$consulta="SELECT * FROM usuarios WHERE usuario='$usuario' and clave='$clave'";
 	$resultado=mysqli_query($conexion,$consulta);
 	$filas=mysqli_num_rows($resultado);
 	if ($filas){
+		$fila = mysqli_fetch_assoc($resultado);
+		$_SESSION['rol'] = $fila['rol'];
+		$_SESSION['usuario_id'] = $fila['id'];
 		header("location:registrosa.php");
 	}else{
 		?>
