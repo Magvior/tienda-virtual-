@@ -59,6 +59,11 @@
                 ?>
                   <a href="ver_producto.php" target="_self" class="nav-link">Registra Productos</a>
                 <?php
+              }
+              else{
+                ?>
+                  <a href="comprar_producto.php" target="_self" class="nav-link">Comprar Productos</a>
+                <?php
                 }
             }
         ?>

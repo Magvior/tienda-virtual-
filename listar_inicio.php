@@ -1,6 +1,6 @@
 
 <?php
-  ini_set('display errors', 1);
+  ini_set('display_errors', 1);
   error_reporting(E_ALL);
   include('db.php');
   if (session_status() === PHP_SESSION_NONE) {
@@ -39,7 +39,7 @@
     <?php 
     if (isset($_SESSION['usuario'])) {
       $usuario=$_SESSION['usuario'];
-      $data=mysqli_query($conexion,"SELECT usuario, clave,nombre_negocio FROM usuarios WHERE usuario ='$usuario'");
+      $data=mysqli_query($conexion,"SELECT usuario, clave,producto FROM usuarios WHERE usuario ='$usuario'");
       while($consulta=mysqli_fetch_array($data)){ 
       ?>
       <tr>

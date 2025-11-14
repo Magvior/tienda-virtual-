@@ -1,5 +1,5 @@
 <?php
-	ini_set('display errors', 1);
+	ini_set('display_errors', 1);
 	error_reporting(E_ALL);
 	$usuario=$_POST['usuario'];
 	$clave=$_POST['clave'];
@@ -12,7 +12,9 @@
 		$fila = mysqli_fetch_assoc($resultado);
 		$_SESSION['rol'] = $fila['rol'];
 		$_SESSION['usuario_id'] = $fila['id'];
+		$_SESSION['usuario'] = $fila['usuario'];
 		header("location:registrosa.php");
+		exit();
 	}else{
 		?>
         <?php

@@ -43,6 +43,7 @@ body {
         <th>Cantidad</th>
         <th>Precio</th>
         <th>Agencia</th>
+        <th>Op.</th>
       </tr>
     </thead>  
     <tbody>
@@ -55,6 +56,7 @@ body {
             $nombre = $row['nombre'];
             $cantidad= $row['cantidad'];
             $precio = $row['precio'];
+            $tipo = $row['tipo'];
             $nombre_negocio = $row['nombre_negocio'];
         ?>
           <tr>
@@ -63,7 +65,41 @@ body {
             <td><?php echo $cantidad ?></td>
             <td><?php echo $precio ?></td>
             <td><?php echo $nombre_negocio?></td>
-    
+            <td>
+              <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modal<?= $row['id'] ?>">Editar</button>
+            </td>
+            <div class="modal fade" id="modal<?= $row['id'] ?>" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1">
+              <div class="modal-dialog">
+                  <div class="modal-content">
+                      <div class="modal-header">
+                          <h5 class="modal-title">Actualizar Producto</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                      </div>
+                      <div class="modal-body">
+                          <form action="editar_producto.php" method="POST">
+                              <div class="form-floating mb-3">
+                                  <input type="text" class="form-control form-control-sm" name="nombre" value="<?= htmlspecialchars($nombre); ?>" min="1" required>
+                                  <label>Nombre</label>
+                                  </div>
+                              <div class="form-floating mb-3">
+                                  <input type="number" class="form-control form-control-sm" name="cantidad" value="<?= htmlspecialchars($cantidad); ?>" min="1" required>
+                                  <label>Cantidad</label>
+                              </div>
+                              <div class="form-floating mb-3">
+                                  <input type="number" class="form-control form-control-sm" name="precio" value="<?= htmlspecialchars($precio); ?>" min="1" required>
+                                  <label>Precio</label>
+                              </div>
+                                <input type="text" name="id" value="<?= htmlspecialchars($id); ?>" min="1" required>
+                                <input type="text" name="tipo" value="<?= htmlspecialchars($tipo); ?>" min="1" required>
+                              <div class="modal-footer">
+                                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                                  <button type="submit" class="btn btn-primary">Guardar</button>
+                              </div>
+                          </form>
+                      </div>
+                  </div>
+              </div>
+          </div>
         <?php
           }
         }
